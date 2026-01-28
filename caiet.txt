@@ -1,0 +1,129 @@
+Html zona de strucutra
+
+poti crae un html folosind index.html
+
+dam semnul exclamarii   
+si face o structura  
+
+exista partea de css
+
+,cascading stile  se schimba stilul unui entitati 
+
+lu h1 h2 paragrafe etc...
+in doua moduri, deaobicei in head
+
+style  si i
+
+Java e zona interactiva
+ iar html si css declarative
+
+in script este javascipt iar sus e css
+
+MVC Model view Controler
+
+practic 3 componente
+
+datele e textul efectiv
+
+view : vizual ce se intampla cu el 
+
+controler : interactiune  intre ele  
+
+
+Ex 
+
+Document Object Model 
+DOM-ul are nste lucruri
+
+are taguri doctype
+
+apoi html 
+
+apoi se terman gen html /html 
+head s i body
+
+headeul nu se vede
+
+ce e in body se vede
+
+Headul e menit sa descrie requestul (pagina)
+
+si simialr in request can faceam atucnea aveam si headere
+
+ adica o descirere a cea ce exista acol odehja
+
+ in interior am niste date de genu lacela
+
+
+ aceste date fac un arbora , intors invers
+
+html cu doi copii Head si Body in body poate fi orice fel de chestie in interior 
+
+nu conteaza indentarea in html 
+
+mereu o sa ne intalnim cu sitatia de mutle itemuri , altele si altele etc.. 
+
+divurile sunt in general containere 
+
+taote sunt divuri in genral si contin alt ceva in itnerior
+
+Div pt ca doresc sa  schimb doar la cateva chestii culoarea si asta e o mdoaltiate, prin divuri
+
+din punct de vedere al interfetei finale 
+
+ultima chestie este wsa lucrez cu bussines logic
+
+in genral orice fel de site are 3 lucruri 
+
+
+
+logica de bussines, am date si asa mai departe 
+
+aici , in server, la orice request de client va raspunde  
+UI da atre server 
+si el va transmite i nformad e html , css si s javascipt 
+si el va salva date itnro baza de date  
+
+cele 3 mai rcomponete 
+
+UI e view
+
+Data Base e modelul
+
+serverul e controlelrur
+
+input  e de typul date tyme etc...  date ,datwetyme, range, password , etc...
+
+full stack face front si backend , cu pyrthon faci backend, se fac si aceste 3 componente, 
+
+partea de web e o parte destul de improtanta
+
+e permisiv Html chair daca nu  e 100 ceva, continua sa functioneze 
+
+SEO 
+Paragraf 
+
+pt a ajuta ceste crowlere (=)  
+exista tagur ,,semantice" 
+
+in mainesa fie mai mutle chestii,
+ bag si pun div in interior
+ 
+ Head nu se vede headerul se vede
+
+ iar in header e conceptul de navigare
+in header avem div , o chestei de navigare 
+
+in interior este o navigare 
+
+CSS sleecteaza un stil si aplica pe date 
+
+ID e cel ma iimprotant in html acol oe unic si e cu # in fata
+
+exista mia mutle tipruri, ,,flex si grid"
+
+le pun in main aceste gridur isi se comport aidentic
+
+si leam pus intrun grid 
+
+flexboggy froggy exerciti html 
